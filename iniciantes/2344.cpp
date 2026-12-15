@@ -1,0 +1,28 @@
+#include <bits/stdc++.h>
+ 
+using namespace std;
+ 
+int main() {
+ 
+    int n;
+    
+    cin >> n;
+    
+    if(n == 0){
+        cout << "E" << endl;
+    }
+    else if(n > 0 && n < 36){
+        cout << "D" << endl;
+    }
+    else if(n > 35 && n < 61){
+        cout << "C" << endl;
+    }
+    else if(n > 60 && n < 86){
+        cout << "B" << endl;
+    } 
+    else if(n > 85 && n < 101){
+        cout << "A" << endl;
+    }
+ 
+    return 0;
+}
